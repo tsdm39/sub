@@ -11,6 +11,10 @@ PlayResY: 1080
 LayoutResX: 1920
 LayoutResY: 1080
 
+[Aegisub Project Garbage]
+Scroll Position: 150
+Active Line: 164
+
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
@@ -118,8 +122,6 @@ Dialogue: 0,0:03:16.24,0:03:17.86,对白 日语,,0,0,0,,一体 何が できん�
 Dialogue: 1,0:03:16.24,0:03:17.86,对白 中文,,0,0,0,,到底能翻出什么浪来…
 Dialogue: 0,0:03:17.95,0:03:18.91,对白 日语,,0,0,0,,おい 武器！
 Dialogue: 1,0:03:17.95,0:03:18.91,对白 中文,,0,0,0,,喂 他有枪！
-Dialogue: 0,0:03:20.28,0:03:21.70,对白 日语,,0,0,0,,ぐっ！
-Dialogue: 1,0:03:20.28,0:03:21.70,对白 中文,,0,0,0,,呃！
 Dialogue: 0,0:03:21.78,0:03:23.70,对白 日语,,0,0,0,,…っぶね
 Dialogue: 1,0:03:21.78,0:03:23.70,对白 中文,,0,0,0,,…好险
 Dialogue: 0,0:03:23.79,0:03:26.25,对白 日语,,0,0,0,,危ねえのはてめえだ ボケ！
@@ -194,8 +196,6 @@ Dialogue: 0,0:04:56.13,0:04:57.80,对白 日语,,0,0,0,,何 言ってやがる �
 Dialogue: 1,0:04:56.13,0:04:57.80,对白 中文,,0,0,0,,你臭丫头嘴里放什么屁呢
 Dialogue: 0,0:04:57.88,0:05:00.30,对白 日语,,0,0,0,,私は逃げなかった
 Dialogue: 1,0:04:57.88,0:05:00.30,对白 中文,,0,0,0,,我可没有逃
-Dialogue: 0,0:05:00.97,0:05:01.93,对白 日语,,0,0,0,,いっ！
-Dialogue: 1,0:05:00.97,0:05:01.93,对白 中文,,0,0,0,,嘶！
 Dialogue: 0,0:05:02.01,0:05:02.80,对白 日语,,0,0,0,,あっ！
 Dialogue: 1,0:05:02.01,0:05:02.80,对白 中文,,0,0,0,,啊！
 Dialogue: 0,0:05:02.89,0:05:07.81,对白 日语,,0,0,0,,てめえ！ お嬢のくせに ナメやがって！
