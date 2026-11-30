@@ -11,10 +11,6 @@ PlayResY: 1080
 LayoutResX: 1920
 LayoutResY: 1080
 
-[Aegisub Project Garbage]
-Scroll Position: 150
-Active Line: 164
-
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
@@ -472,7 +468,7 @@ Dialogue: 1,0:13:22.72,0:13:24.47,对白 中文,,0,0,0,,是个小鬼耶
 Dialogue: 0,0:13:26.06,0:13:27.97,对白 日语,,0,0,0,,やったあ～！
 Dialogue: 1,0:13:26.06,0:13:27.97,对白 中文,,0,0,0,,太棒啦～！
 Dialogue: 0,0:13:30.85,0:13:33.48,对白 日语,,0,0,0,,生きてる？ 生きてるぅ～！
-Dialogue: 1,0:13:30.85,0:13:33.48,对白 中文,,0,0,0,,我活着？ 我活过来啦～！
+Dialogue: 1,0:13:30.85,0:13:33.48,对白 中文,,0,0,0,,活过来了？ 活过来啦～！
 Dialogue: 0,0:13:46.62,0:13:47.70,对白 日语,,0,0,0,,Ｄ？
 Dialogue: 1,0:13:46.62,0:13:47.70,对白 中文,,0,0,0,,D？
 Dialogue: 0,0:13:51.08,0:13:53.50,对白 日语,,0,0,0,,えっ？ ロック解除された？
