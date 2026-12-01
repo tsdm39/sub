@@ -11,6 +11,14 @@ PlayResY: 1080
 LayoutResX: 1920
 LayoutResY: 1080
 
+[Aegisub Project Garbage]
+Audio File: A:/a1/cp2/01代理.mp4
+Video File: A:/a1/cp2/01代理.mp4
+Video Zoom Percent: 0.625000
+Scroll Position: 322
+Active Line: 329
+Video Position: 15199
+
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: 对白 日语,Dream Han Sans J W20,46,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.4,0,2,10,10,30,1
@@ -24,6 +32,7 @@ Style: 歌词 中文,Dream Han Sans HC W20,46,&H00AA7271,&H000000FF,&H00AA7271,&
 Style: OP 英语,Agency FB,55,&H00C9FE35,&HFFFFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,25,25,10,1
 Style: OP 中文,方正姚体,55,&H00C9FE35,&HFF0000FF,&H00AA7271,&H00000000,0,0,0,0,100,100,0,0,1,0,0,9,25,25,10,1
 Style: 声明,梦源宋体 CN,80,&H00FFFFFF,&H00FFFFFF,&H27FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0.5,0.8,7,0,0,0,1
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -58,10 +67,14 @@ Dialogue: 0,0:00:44.54,0:00:48.05,对白 日语,,0,0,0,,偉そうに お前は�
 Dialogue: 1,0:00:48.13,0:00:50.09,对白 中文,,0,0,0,,呃… 那倒没有
 Dialogue: 0,0:00:48.13,0:00:50.09,对白 日语,,0,0,0,,いや… ないけどさ
 Dialogue: 0,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\an7\pos(1110,300)\fscx100\fscy100\bord0\shad0\1c&H3545FF&\p1}m 35 0 l 620 0 590 75 5 75 m -5 0 l 10 0 -20 75 -35 75 m -40 0 l -30 0 -60 75 -70 75 m -70 0 l -63 0 -93 75 -100 75{\p0}
+Dialogue: 1,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\fnArial Black\b0\i0\fs94\fscx79\fscy100\fsp-3\1c&H1410D4&\1a&H00&\3c&H2014C9&\3a&H35&\bord0.45\blur0.55\shad0\pos(418,136)}TSDM{\fnArial\fs49\fscx100\fsp0\1c&H1710C8&\bord0\blur0.45}\h|\h{\fnMicrosoft YaHei\b1\fs54\1c&H191919&\3c&HFFFFFF&\3a&H60&\bord0.9\blur0.65}字幕组译制
+Dialogue: 0,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\fnArial Black\b0\i0\fs94\fscx79\fscy100\fsp-3\alpha&H00&\1c&H1410D4&\3c&H2014C9&\bord0.45\shad0\blur0.65\pos(418,136)}TSDM{\fnArial\fs49\fscx100\fsp0\bord0\blur0.45}\h|\h{\fnMicrosoft YaHei\b1\fs54\1c&H191919&\3c&HFFFFFF&\3a&H48&\bord2\blur1}字幕组译制
 Dialogue: 1,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\an7\pos(1125,195)\fn思源黑体 Heavy\b1\fs94\fscx110\fscy100\fax-0.22\bord0\shad0\1c&H3545FF&}赛博朋克
 Dialogue: 2,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\an7\pos(1120,190)\fn思源黑体 Heavy\b1\fs94\fscx110\fscy100\fax-0.22\bord0\shad0\1c&H00F5FF&}赛博朋克
 Dialogue: 3,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\an5\pos(1425,337)\fn思源黑体 Heavy\b1\fs51\fscx100\fscy100\fsp7\fax-0.20\bord0\shad0\1c&H101010&}边缘行者 Ⅱ
-Dialogue: 4,0:01:35.41,0:01:43.71,声明,,0,0,0,,{*此行你可以自行修改和拆轴 我把需要的内容都写这里了}TSDM |字幕组译制\N翻校：Lomenot 轴&压：Timq
+Dialogue: 0,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\fnMicrosoft YaHei\b1\i0\fs36\fscx100\fscy100\fsp0\1a&HFF&\3c&H1814E2&\3a&H66&\bord2.2\blur3\shad0\pos(1293.2,156.4)}翻校\h|\h{\fnArial\fs40\3c&HFFFFFF&\3a&H22&\bord3.5\blur4}Lomenot\N{\fnMicrosoft YaHei\fs36\3c&H1814E2&\3a&H66&\bord2.2\blur3}繁化\h|\h{\fnArial\fs40\3c&HFFFFFF&\3a&H22&\bord3.5\blur4}Angela.E\hBalzac\N{\fnMicrosoft YaHei\fs36\3c&H1814E2&\3a&H66&\bord2.2\blur3}轴&压\h|\h{\fnArial\fs40\3c&HFFFFFF&\3a&H22&\bord3.5\blur4}Timq
+Dialogue: 1,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\fnMicrosoft YaHei\b1\i0\fs36\fscx100\fscy100\fsp0\1c&H1410D4&\1a&H00&\bord0\blur0.45\shad0\pos(1293.2,156.4)}翻校\h|\h{\fnArial\fs40\1c&H191919&\3c&HFFFFFF&\3a&H66&\bord0.8\blur0.55}Lomenot\N{\fnMicrosoft YaHei\fs36\1c&H1410D4&\bord0\blur0.45}繁化\h|\h{\fnArial\fs40\1c&H191919&\bord0.8\blur0.55}Angela.E\hBalzac\N{\fnMicrosoft YaHei\fs36\1c&H1410D4&\bord0\blur0.45}轴&压\h|\h{\fnArial\fs40\1c&H191919&\bord0.8\blur0.55}Timq
+Comment: 4,0:01:35.41,0:01:43.71,声明,,0,0,0,,{\pos(920,18)}{*此行你可以自行修改和拆轴 我把需要的内容都写这里了}\N翻校：Lomenot 繁化：Angela.E轴&压：Timq
 Dialogue: 1,0:02:00.93,0:02:03.97,OP 中文,,0,0,0,,星期六夜里 十点十五分
 Dialogue: 0,0:02:00.93,0:02:03.97,OP 英语,,0,0,0,,10:15 on the Saturday night
 Dialogue: 1,0:02:05.31,0:02:10.32,OP 中文,,0,0,0,,{\c&H85F929&}长条灯管下 水龙头滴着水
