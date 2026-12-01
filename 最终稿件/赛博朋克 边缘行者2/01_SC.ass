@@ -14,10 +14,10 @@ LayoutResY: 1080
 [Aegisub Project Garbage]
 Audio File: A:/a1/cp2/01代理.mp4
 Video File: A:/a1/cp2/01代理.mp4
+Video AR Mode: 4
+Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Scroll Position: 322
-Active Line: 329
-Video Position: 15199
+Video Position: 317
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -72,8 +72,8 @@ Dialogue: 0,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\fnArial Black\b0\i0\fs94\fsc
 Dialogue: 1,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\an7\pos(1125,195)\fn思源黑体 Heavy\b1\fs94\fscx110\fscy100\fax-0.22\bord0\shad0\1c&H3545FF&}赛博朋克
 Dialogue: 2,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\an7\pos(1120,190)\fn思源黑体 Heavy\b1\fs94\fscx110\fscy100\fax-0.22\bord0\shad0\1c&H00F5FF&}赛博朋克
 Dialogue: 3,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\an5\pos(1425,337)\fn思源黑体 Heavy\b1\fs51\fscx100\fscy100\fsp7\fax-0.20\bord0\shad0\1c&H101010&}边缘行者 Ⅱ
-Dialogue: 0,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\fnMicrosoft YaHei\b1\i0\fs36\fscx100\fscy100\fsp0\1a&HFF&\3c&H1814E2&\3a&H66&\bord2.2\blur3\shad0\pos(1293.2,156.4)}翻校\h|\h{\fnArial\fs40\3c&HFFFFFF&\3a&H22&\bord3.5\blur4}Lomenot\N{\fnMicrosoft YaHei\fs36\3c&H1814E2&\3a&H66&\bord2.2\blur3}繁化\h|\h{\fnArial\fs40\3c&HFFFFFF&\3a&H22&\bord3.5\blur4}Angela.E\hBalzac\N{\fnMicrosoft YaHei\fs36\3c&H1814E2&\3a&H66&\bord2.2\blur3}轴&压\h|\h{\fnArial\fs40\3c&HFFFFFF&\3a&H22&\bord3.5\blur4}Timq
-Dialogue: 1,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\fnMicrosoft YaHei\b1\i0\fs36\fscx100\fscy100\fsp0\1c&H1410D4&\1a&H00&\bord0\blur0.45\shad0\pos(1293.2,156.4)}翻校\h|\h{\fnArial\fs40\1c&H191919&\3c&HFFFFFF&\3a&H66&\bord0.8\blur0.55}Lomenot\N{\fnMicrosoft YaHei\fs36\1c&H1410D4&\bord0\blur0.45}繁化\h|\h{\fnArial\fs40\1c&H191919&\bord0.8\blur0.55}Angela.E\hBalzac\N{\fnMicrosoft YaHei\fs36\1c&H1410D4&\bord0\blur0.45}轴&压\h|\h{\fnArial\fs40\1c&H191919&\bord0.8\blur0.55}Timq
+Dialogue: 0,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\fnMicrosoft YaHei\b1\i0\fs36\fscx100\fscy100\fsp0\1a&HFF&\3c&H1814E2&\3a&H66&\bord2.2\blur3\shad0\pos(1293.2,156.4)}翻校\h|\h{\fnArial\fs40\3c&HFFFFFF&\3a&H22&\bord3.5\blur4}Lomenot\N{\fnMicrosoft YaHei\fs36\3c&H1814E2&\3a&H66&\bord2.2\blur3}轴&压\h|\h{\fnArial\fs40\3c&HFFFFFF&\3a&H22&\bord3.5\blur4}Timq
+Dialogue: 1,0:01:35.41,0:01:43.71,Default,,0,0,0,,{\fnMicrosoft YaHei\b1\i0\fs36\fscx100\fscy100\fsp0\1c&H1410D4&\1a&H00&\bord0\blur0.45\shad0\pos(1293.2,156.4)}翻校\h|\h{\fnArial\fs40\1c&H191919&\3c&HFFFFFF&\3a&H66&\bord0.8\blur0.55}Lomenot\N{\fnMicrosoft YaHei\fs36\1c&H1410D4&\bord0\blur0.45}轴&压\h|\h{\fnArial\fs40\1c&H191919&\bord0.8\blur0.55}Timq
 Comment: 4,0:01:35.41,0:01:43.71,声明,,0,0,0,,{\pos(920,18)}{*此行你可以自行修改和拆轴 我把需要的内容都写这里了}\N翻校：Lomenot 繁化：Angela.E轴&压：Timq
 Dialogue: 1,0:02:00.93,0:02:03.97,OP 中文,,0,0,0,,星期六夜里 十点十五分
 Dialogue: 0,0:02:00.93,0:02:03.97,OP 英语,,0,0,0,,10:15 on the Saturday night
