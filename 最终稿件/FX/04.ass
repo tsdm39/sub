@@ -11,6 +11,15 @@ YCbCr Matrix: TV.709
 LayoutResX: 1920
 LayoutResY: 1080
 
+[Aegisub Project Garbage]
+Audio File: A:/a1/FX战士代理 04 [F89CC7E7].mkv
+Video File: A:/a1/FX战士代理 04 [F89CC7E7].mkv
+Video AR Mode: 4
+Video AR Value: 1.777778
+Scroll Position: 855
+Active Line: 868
+Video Position: 34164
+
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: 对白 中文,梦源黑体 SC W20,70,&H00FFFFFF,&H000000FF,&H00000000,&H0000FFFF,0,0,0,0,100,100,1,0,1,1.4,0,2,10,10,68,1
@@ -920,4 +929,4 @@ Dialogue: 0,0:23:30.33,0:23:32.12,对白 日语,,0,0,0,,だって知ってます
 Dialogue: 1,0:23:30.33,0:23:32.12,对白 中文,,0,0,0,,因为我已经掌握了
 Dialogue: 0,0:23:32.12,0:23:34.95,对白 日语,,0,0,0,,FXの必勝法
 Dialogue: 1,0:23:32.12,0:23:34.95,对白 中文,,0,0,0,,FX的必胜法
-Dialogue: 0,0:23:34.94,3:56:19.19,对白 日语,,0,0,0,,{\c&H000000&\\3c&HFFFFFF&\bord3\pos(218,1074)}插画: 生倉のゑる
+Dialogue: 0,0:23:34.94,0:23:44.93,对白 日语,,0,0,0,,{\c&H000000&\\3c&HFFFFFF&\bord3\pos(218,1074)}插画: 生倉のゑる
