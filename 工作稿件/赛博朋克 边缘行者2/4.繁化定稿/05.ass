@@ -28,21 +28,29 @@ Style: OP 中文,方正姚体,55,&H00C9FE35,&HFF0000FF,&H00AA7271,&H00000000,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:27.42,0:00:35.72,Default,,0,0,0,,{\an7\pos(1110,300)\fscx100\fscy100\bord0\shad0\1c&H3545FF&\p1}m 35 0 l 620 0 590 75 5 75 m -5 0 l 10 0 -20 75 -35 75 m -40 0 l -30 0 -60 75 -70 75 m -70 0 l -63 0 -93 75 -100 75{\p0}
+Dialogue: 1,0:00:27.42,0:00:35.72,Default,,0,0,0,,{\fnArial Black\b0\i0\fs94\fscx79\fscy100\fsp-3\1c&H1410D4&\1a&H00&\3c&H2014C9&\3a&H35&\bord0.45\blur0.55\shad0\pos(418,136)}TSDM{\fnArial\fs49\fscx100\fsp0\1c&H1710C8&\bord0\blur0.45}\h|\h{\fnMicrosoft YaHei\b1\fs54\1c&H191919&\3c&HFFFFFF&\3a&H60&\bord0.9\blur0.65}字幕组译制
+Dialogue: 0,0:00:27.42,0:00:35.72,Default,,0,0,0,,{\fnArial Black\b0\i0\fs94\fscx79\fscy100\fsp-3\alpha&H00&\1c&H1410D4&\3c&H2014C9&\bord0.45\shad0\blur0.65\pos(418,136)}TSDM{\fnArial\fs49\fscx100\fsp0\bord0\blur0.45}\h|\h{\fnMicrosoft YaHei\b1\fs54\1c&H191919&\3c&HFFFFFF&\3a&H48&\bord2\blur1}字幕组译制
+Dialogue: 1,0:00:27.42,0:00:35.72,Default,,0,0,0,,{\an7\pos(1125,195)\fn思源黑体 Heavy\b1\fs94\fscx110\fscy100\fax-0.22\bord0\shad0\1c&H3545FF&}赛博朋克
+Dialogue: 2,0:00:27.42,0:00:35.72,Default,,0,0,0,,{\an7\pos(1120,190)\fn思源黑体 Heavy\b1\fs94\fscx110\fscy100\fax-0.22\bord0\shad0\1c&H00F5FF&}赛博朋克
+Dialogue: 3,0:00:27.42,0:00:35.72,Default,,0,0,0,,{\an5\pos(1425,337)\fn思源黑体 Heavy\b1\fs51\fscx100\fscy100\fsp7\fax-0.20\bord0\shad0\1c&H101010&}边缘行者 Ⅱ
+Dialogue: 0,0:00:27.42,0:00:35.72,Default,,0,0,0,,{\fnMicrosoft YaHei\b1\i0\fs36\fscx100\fscy100\fsp0\1a&HFF&\3c&H1814E2&\3a&H66&\bord2.2\blur3\shad0\pos(1293.2,156.4)}翻校\h|\h{\fnArial\fs40\3c&HFFFFFF&\3a&H22&\bord3.5\blur4}Lomenot\N{\fnMicrosoft YaHei\fs36\3c&H1814E2&\3a&H66&\bord2.2\blur3}繁化\h|\h{\fnArial\fs40\3c&HFFFFFF&\3a&H22&\bord3.5\blur4}Angela.E\hBalzac\N{\fnMicrosoft YaHei\fs36\3c&H1814E2&\3a&H66&\bord2.2\blur3}轴&压\h|\h{\fnArial\fs40\3c&HFFFFFF&\3a&H22&\bord3.5\blur4}Timq
+Dialogue: 1,0:00:27.42,0:00:35.72,Default,,0,0,0,,{\fnMicrosoft YaHei\b1\i0\fs36\fscx100\fscy100\fsp0\1c&H1410D4&\1a&H00&\bord0\blur0.45\shad0\pos(1293.2,156.4)}翻校\h|\h{\fnArial\fs40\1c&H191919&\3c&HFFFFFF&\3a&H66&\bord0.8\blur0.55}Lomenot\N{\fnMicrosoft YaHei\fs36\1c&H1410D4&\bord0\blur0.45}繁化\h|\h{\fnArial\fs40\1c&H191919&\bord0.8\blur0.55}Angela.E\hBalzac\N{\fnMicrosoft YaHei\fs36\1c&H1410D4&\bord0\blur0.45}轴&压\h|\h{\fnArial\fs40\1c&H191919&\bord0.8\blur0.55}Timq
+Dialogue: 3,0:00:27.42,0:00:35.72,Default,,0,0,0,,{\an5\pos(1425,337)\fn思源黑体 Heavy\b1\fs51\fscx100\fscy100\fsp7\fax-0.20\bord0\shad0\1c&H101010&}边缘行者 Ⅱ
 Dialogue: 0,0:00:27.44,0:00:35.74,Default,,0,0,0,,{\an7\pos(1110,300)\fscx100\fscy100\bord0\shad0\1c&H3545FF&\p1}m 35 0 l 620 0 590 75 5 75 m -5 0 l 10 0 -20 75 -35 75 m -40 0 l -30 0 -60 75 -70 75 m -70 0 l -63 0 -93 75 -100 75{\p0}
 Dialogue: 1,0:00:27.44,0:00:35.74,Default,,0,0,0,,{\an7\pos(1125,195)\fn思源黑体 Heavy\b1\fs94\fscx110\fscy100\fax-0.22\bord0\shad0\1c&H3545FF&}赛博朋克
 Dialogue: 2,0:00:27.44,0:00:35.74,Default,,0,0,0,,{\an7\pos(1120,190)\fn思源黑体 Heavy\b1\fs94\fscx110\fscy100\fax-0.22\bord0\shad0\1c&H00F5FF&}赛博朋克
 Dialogue: 3,0:00:27.44,0:00:35.74,Default,,0,0,0,,{\an5\pos(1425,337)\fn思源黑体 Heavy\b1\fs51\fscx100\fscy100\fsp7\fax-0.20\bord0\shad0\1c&H101010&}边缘行者 Ⅱ
 Dialogue: 1,0:00:52.96,0:00:56.00,OP 中文,,0,0,0,,星期六夜里 十点十五分
-Dialogue: 1,0:00:57.34,0:01:02.35,OP 中文,,0,0,0,,{\c&H85F929&}长条灯管下 水龙头滴着水
-Dialogue: 1,0:01:04.38,0:01:07.64,OP 中文,,0,0,0,,而我枯坐在厨房的水槽里
-Dialogue: 1,0:01:10.13,0:01:11.85,OP 中文,,0,0,0,,{\c&HFFFF62&}水滴不断落下
-Dialogue: 2,0:01:11.53,0:01:14.99,OP 中文,,0,0,0,,{\an8\k35\c&HFFFF62&}滴 {\k35\fs40}答 {\k35\fs55}滴 {\k35\fs40}答 {\k36\fs55}滴 {\k35\fs40}答 {\k36\fs55}滴 {\k35\fs40}答 {\k36\fs55}滴 {\k28\fs40}答
 Dialogue: 0,0:00:52.96,0:00:56.00,OP 英语,,0,0,0,,10:15 on the Saturday night
+Dialogue: 1,0:00:57.34,0:01:02.35,OP 中文,,0,0,0,,{\c&H85F929&}长条灯管下 水龙头滴着水
 Dialogue: 0,0:00:57.34,0:01:02.35,OP 英语,,0,0,0,,{\c&H85F929&}And the tap drips under the strip light
+Dialogue: 1,0:01:04.38,0:01:07.64,OP 中文,,0,0,0,,而我枯坐在厨房的水槽里
 Dialogue: 0,0:01:04.38,0:01:07.64,OP 英语,,0,0,0,,And I'm sitting in the kitchen sink
+Dialogue: 1,0:01:10.13,0:01:11.85,OP 中文,,0,0,0,,{\c&HFFFF62&}水滴不断落下
 Dialogue: 0,0:01:10.13,0:01:11.85,OP 英语,,0,0,0,,{\c&HFFFF62&}And the tap drips
+Dialogue: 2,0:01:11.53,0:01:14.99,OP 中文,,0,0,0,,{\an8\k35\c&HFFFF62&}滴 {\k35\fs40}答 {\k35\fs55}滴 {\k35\fs40}答 {\k36\fs55}滴 {\k35\fs40}答 {\k36\fs55}滴 {\k35\fs40}答 {\k36\fs55}滴 {\k28\fs40}答
 Dialogue: 0,0:01:11.53,0:01:14.99,OP 英语,,0,0,0,,{\an2\k35\c&HFFFF62&}drip {\k35\fs40}drip {\k35\fs55}drip {\k35\fs40}drip {\k36\fs55}drip {\k35\fs40}drip {\k36\fs55}drip {\k35\fs40}drip {\k36\fs55}drip {\k28\fs40}drip
-Dialogue: 0,0:01:47.83,0:01:50.83,对白 日语,,0,0,0,,
 Dialogue: 0,0:01:50.83,0:01:51.49,对白 日语,,0,0,0,,何やって…
 Dialogue: 1,0:01:50.83,0:01:51.49,对白 中文,,0,0,0,,你在搞什…
 Dialogue: 0,0:01:54.45,0:01:55.28,对白 日语,,0,0,0,,Ｄ！
@@ -87,9 +95,9 @@ Dialogue: 0,0:03:31.00,0:03:33.88,对白 日语,,0,0,0,,いい子だ さすが�
 Dialogue: 1,0:03:31.00,0:03:33.88,对白 中文,,0,0,0,,乖孩子 不愧是我的好女儿
 Dialogue: 0,0:03:47.64,0:03:48.81,对白 日语,,0,0,0,,うるさい！
 Dialogue: 1,0:03:47.64,0:03:48.81,对白 中文,,0,0,0,,都给我闭嘴！
-Dialogue: 0,0:03:54.42,0:03:55.28,对白 日语,,0,0,0,,逃げろ！
 Dialogue: 0,0:03:53.02,0:03:54.42,对白 日语,,0,0,0,,サイバーサイコだ！
 Dialogue: 1,0:03:53.02,0:03:54.42,对白 中文,,0,0,0,,是赛博疯子！
+Dialogue: 0,0:03:54.42,0:03:55.28,对白 日语,,0,0,0,,逃げろ！
 Dialogue: 1,0:03:54.42,0:03:55.28,对白 中文,,0,0,0,,快逃！
 Dialogue: 0,0:04:10.75,0:04:12.71,对白 日语,,0,0,0,,クソッ！ タリア…
 Dialogue: 1,0:04:10.75,0:04:12.71,对白 中文,,0,0,0,,操！ 塔莉亚…
@@ -201,10 +209,10 @@ Dialogue: 0,0:08:52.99,0:08:55.24,对白 日语,,0,0,0,,残っていた生身の
 Dialogue: 1,0:08:52.99,0:08:55.24,对白 中文,,0,0,0,,残存的血肉神经组织也好
 Dialogue: 0,0:08:55.33,0:08:57.20,对白 日语,,0,0,0,,脳にも影響が表れました
 Dialogue: 1,0:08:55.33,0:08:57.20,对白 中文,,0,0,0,,大脑也已经出现受损迹象了
-Dialogue: 0,0:08:58.36,0:08:59.21,对白 日语,,0,0,0,,このままでは…
 Dialogue: 0,0:08:57.35,0:08:58.16,对白 日语,,0,0,0,,そうか
-Dialogue: 1,0:08:58.36,0:08:59.21,对白 中文,,0,0,0,,再这样下去…
 Dialogue: 1,0:08:57.35,0:08:58.16,对白 中文,,0,0,0,,知道了
+Dialogue: 0,0:08:58.36,0:08:59.21,对白 日语,,0,0,0,,このままでは…
+Dialogue: 1,0:08:58.36,0:08:59.21,对白 中文,,0,0,0,,再这样下去…
 Dialogue: 0,0:09:19.73,0:09:20.98,对白 日语,,0,0,0,,母さんは？
 Dialogue: 1,0:09:19.73,0:09:20.98,对白 中文,,0,0,0,,我妈呢？
 Dialogue: 0,0:09:29.57,0:09:31.90,对白 日语,,0,0,0,,終わりだよ 私は
