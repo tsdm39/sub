@@ -12,14 +12,14 @@ LayoutResX: 1920
 LayoutResY: 1080
 
 [Aegisub Project Garbage]
-Audio File: ../../../workspace/toaru/06/[SubsPlease] Toaru Anbu no Item - 06 (1080p) [63881B84].mkv
-Video File: ../../../workspace/toaru/06/[SubsPlease] Toaru Anbu no Item - 06 (1080p) [63881B84].mkv
+Audio File: ../../workspace/toaru/06/[SubsPlease] Toaru Anbu no Item - 06 (1080p) [63881B84].mkv
+Video File: ../../workspace/toaru/06/[SubsPlease] Toaru Anbu no Item - 06 (1080p) [63881B84].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.500000
-Scroll Position: 143
-Active Line: 145
-Video Position: 4145
+Scroll Position: 566
+Active Line: 581
+Video Position: 20727
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -575,12 +575,11 @@ Dialogue: 1,0:12:52.25,0:12:55.59,对白 中文,Mugino,0,0,0,,这下 忽然就�
 Dialogue: 0,0:12:52.25,0:12:55.59,对白 日语,Mugino,0,0,0,,俄然 真実味を帯びてきたな
 Dialogue: 0,0:12:52.96,0:12:55.96,Default,,0,0,0,,{\an5\fnSource Han Serif SC\fs60\b0\c&HFFFFFF&\bord0\shad0\blur0.3\fsp6\pos(715.667,510.333)}「竞技场」
 Comment: 0,0:13:06.10,0:13:08.31,Signs,Sign,0,0,0,,BOOK RESTORATION ROOM
-Dialogue: 0,0:13:06.10,0:13:08.31,Default,,0,0,0,,{\an7\pos(0,0)\bord0\shad0\fscx100\fscy100\blur12\1c&H5E2B1B&\p1}m 880 322 l 1434 322 1434 462 880 462
-Dialogue: 1,0:13:06.10,0:13:08.31,Default,,0,0,0,,{\an7\pos(0,0)\clip(875,318,1439,466)\bord0\shad0\fscx100\fscy100\blur35\1c&H411A12&\p1}m 880 322 l 1075 322 1075 462 880 462
-Dialogue: 1,0:13:06.10,0:13:08.31,Default,,0,0,0,,{\an7\pos(0,0)\clip(875,318,1439,466)\bord0\shad0\fscx100\fscy100\blur35\1c&H763726&\p1}m 1245 322 l 1434 322 1434 462 1245 462
-Dialogue: 2,0:13:06.10,0:13:08.31,Default,,0,0,0,,{\an5\pos(1155,390)\fn梦源宋体 CN\fs102\b0\fsp8\fscx96\fscy100\bord1.5\shad0\blur2.5\1c&H180E04&\3c&H180E04&\alpha&H18&}古书修缮室
-Dialogue: 3,0:13:06.10,0:13:08.31,Default,,0,0,0,,{\an5\pos(1154,385)\fn梦源宋体 CN\fs102\b0\fsp8\fscx96\fscy100\bord0.8\xshad0\yshad2.5\blur0.6\1c&HBCC292&\3c&H68603C&\4c&H423C22&}古书修缮室
-Dialogue: 4,0:13:06.10,0:13:08.31,Default,,0,0,0,,{\an5\pos(1154,385)\clip(885,356,1425,378)\fn梦源宋体 CN\fs102\b0\fsp8\fscx96\fscy100\bord0\shad0\blur1.2\1c&H828056&\1a&H55&}古书修缮室
+Dialogue: 0,0:13:06.10,0:13:08.31,Default,,0,0,0,,{\an7\move(0,0,77.8,0)\bord0\shad0\fscx100\fscy100\blur12\1c&H5E2B1B&\p1}m 880 322 l 1434 322 1434 462 880 462
+Dialogue: 1,0:13:06.10,0:13:08.31,Default,,0,0,0,,{\an7\move(0,0,77.8,0)\clip(875,318,1439,466)\bord0\shad0\fscx100\fscy100\blur35\1c&H411A12&\p1}m 880 322 l 1075 322 1075 462 880 462
+Dialogue: 2,0:13:06.10,0:13:08.31,Default,,0,0,0,,{\an5\move(1155,390,1232.8,390)\fn梦源宋体 CN\fs102\b0\fsp8\fscx96\fscy100\bord1.5\shad0\blur2.5\1c&H180E04&\3c&H180E04&\alpha&H18&}古书修缮室
+Dialogue: 3,0:13:06.10,0:13:08.31,Default,,0,0,0,,{\an5\move(1155,390,1232.8,390)\fn梦源宋体 CN\fs102\b0\fsp8\fscx96\fscy100\bord0.8\xshad0\yshad2.5\blur0.6\1c&HBCC292&\3c&H68603C&\4c&H423C22&}古书修缮室
+Dialogue: 4,0:13:06.10,0:13:08.31,Default,,0,0,0,,{\an5\move(1155,390,1232.8,390)\clip(885,356,1425,378)\fn梦源宋体 CN\fs102\b0\fsp8\fscx96\fscy100\bord0\shad0\blur1.2\1c&H828056&\1a&H55&}古书修缮室
 Comment: 1,0:13:06.10,0:13:08.31,场面文本,Sign,0,0,0,,古书修缮室
 Dialogue: 1,0:13:09.28,0:13:14.65,对白 中文,Waniguchi,0,0,0,,我也想上场 为了这一天我还费尽心思弄来了白虎呢
 Dialogue: 0,0:13:09.28,0:13:14.65,对白 日语,Waniguchi,0,0,0,,あたしも試合出たい 今日のために苦労してホワイトタイガー仕入れてきたんだぞ
@@ -633,6 +632,7 @@ Dialogue: 0,0:14:17.96,0:14:20.01,对白 日语,Kaede,0,0,0,,私が痒み止め�
 Dialogue: 1,0:14:22.38,0:14:24.45,对白 中文,Waniguchi,0,0,0,,井上拉斯佩齐亚
 Dialogue: 0,0:14:22.38,0:14:24.45,对白 日语,Waniguchi,0,0,0,,井上ラスペツィア
 Dialogue: 1,0:14:24.45,0:14:25.93,对白 中文,Inoue,0,0,0,,怎个 鳄口姑娘
+Dialogue: 1,0:14:24.45,0:14:25.93,Ruby,Inoue,0,0,0,,{\pos(856,956)}怎 么 了
 Dialogue: 0,0:14:24.45,0:14:25.93,对白 日语,Inoue,0,0,0,,なんどす 鰐口はん
 Dialogue: 1,0:14:25.93,0:14:29.18,对白 中文,Waniguchi,0,0,0,,那是我的位置 别抢啊喂
 Dialogue: 0,0:14:25.93,0:14:29.18,对白 日语,Waniguchi,0,0,0,,そこは私の場所だぞ 横取りするなよ
@@ -724,6 +724,7 @@ Dialogue: 0,0:16:42.57,0:16:43.65,对白 日语,Kaede,0,0,0,推定,ふん
 Dialogue: 1,0:16:44.40,0:16:47.95,对白 中文,Hanayama,0,0,0,,话说 井上 这次你打算用什么缺德的手段
 Dialogue: 0,0:16:44.40,0:16:47.95,对白 日语,Hanayama,0,0,0,,ねえ 井上 今度はどんなえげつない方法を使うの
 Dialogue: 1,0:16:48.61,0:16:51.53,对白 中文,Inoue,0,0,0,,也无啥难个
+Dialogue: 1,0:16:48.61,0:16:51.53,Ruby,Inoue,0,0,0,,{\pos(980,954)}没 什 么 难 的
 Dialogue: 0,0:16:48.61,0:16:51.53,对白 日语,Inoue,0,0,0,,別に 難しいことやありまへん
 Dialogue: 1,0:16:51.91,0:16:55.12,对白 中文,Inoue,0,0,0,,正好附近有个现成的杀人案
 Dialogue: 0,0:16:51.91,0:16:55.12,对白 日语,Inoue,0,0,0,,その辺に殺人事件が転がってはりましたから
@@ -741,20 +742,28 @@ Dialogue: 1,0:17:08.42,0:17:10.05,对白 中文,Hanayama,0,0,0,,别把我跟你�
 Dialogue: 0,0:17:08.42,0:17:10.05,对白 日语,Hanayama,0,0,0,,一緒にすんな 鰐口
 Dialogue: 1,0:17:10.68,0:17:15.85,Ruby,Inoue,0,0,0,,{\pos(634.4,958)}Level 0
 Dialogue: 1,0:17:10.68,0:17:15.85,对白 中文,Inoue,0,0,0,,虽然我是「无能力者」不过在立体造型技术上勿会输给任何人
+Dialogue: 1,0:17:10.68,0:17:15.85,Ruby,Inoue,0,0,0,,{\pos(1308,958)}不
 Dialogue: 0,0:17:10.68,0:17:15.85,对白 日语,Inoue,0,0,0,,レベル0でも 立体物を捏造するモデラー技術では誰にも負けまへん
 Dialogue: 1,0:17:16.27,0:17:20.14,对白 中文,Inoue,0,0,0,,会不会超出某些头脑简单 四肢发达个高等级小鬼个理解范围勿啦?
+Dialogue: 1,0:17:16.27,0:17:20.14,Ruby,Inoue,0,0,0,,{\pos(1322,954)}的
+Dialogue: 1,0:17:16.27,0:17:20.14,Ruby,Inoue,0,0,0,,{\pos(1026,954)}的
+Dialogue: 1,0:17:16.27,0:17:20.14,Ruby,Inoue,0,0,0,,{\pos(1598,956)}了 呢
 Dialogue: 0,0:17:16.27,0:17:20.14,对白 日语,Inoue,0,0,0,,脳筋高レベルっ子には 理解の範疇外かもしれまへんが
 Dialogue: 1,0:17:20.44,0:17:22.65,对白 中文,Waniguchi,0,0,0,,混蛋 你是在说我吗
 Dialogue: 0,0:17:20.44,0:17:22.65,对白 日语,Waniguchi,0,0,0,,てめえ それはあたしのことか
 Dialogue: 1,0:17:23.02,0:17:25.44,对白 中文,Kaede,0,0,0,,你在做什么呢 井上
 Dialogue: 0,0:17:23.02,0:17:25.44,对白 日语,Kaede,0,0,0,,何作ってたの 井上ちゃん
+Dialogue: 1,0:17:25.44,0:17:28.90,Ruby,Inoue,0,0,0,,{\pos(1182,954)}的
 Dialogue: 1,0:17:25.44,0:17:28.90,对白 中文,Inoue,0,0,0,,给剃刀涂上指纹和受害者个血迹
 Dialogue: 0,0:17:25.44,0:17:28.90,对白 日语,Inoue,0,0,0,,指紋と被害者の血痕を塗装したカミソリ
+Dialogue: 1,0:17:28.90,0:17:31.49,Ruby,Inoue,0,0,0,,{\pos(966,952)}的
 Dialogue: 1,0:17:28.90,0:17:31.49,对白 中文,Inoue,0,0,0,,喏 就是理发师用个那种大号剃刀噢
 Dialogue: 0,0:17:28.90,0:17:31.49,对白 日语,Inoue,0,0,0,,理容師さんが持っとるでかいやつどす
 Dialogue: 1,0:17:31.78,0:17:35.90,对白 中文,Inoue,0,0,0,,用这个 就能给无辜个人背上黑锅
+Dialogue: 1,0:17:31.78,0:17:35.90,Ruby,Inoue,0,0,0,,{\pos(1038,952)}的
 Dialogue: 0,0:17:31.78,0:17:35.90,对白 日语,Inoue,0,0,0,,これがあれば 無罪のお人にも冤罪をおっ被せられます
 Dialogue: 1,0:17:36.45,0:17:40.21,对白 中文,Inoue,0,0,0,,多储备一点派得上用场个人才 总没坏处嘛
+Dialogue: 1,0:17:36.45,0:17:40.21,Ruby,Inoue,0,0,0,,{\pos(1026,954)}的
 Dialogue: 0,0:17:36.45,0:17:40.21,对白 日语,Inoue,0,0,0,,使える人材 ストックしといて損はないどすえ
 Dialogue: 1,0:17:41.26,0:17:44.67,对白 中文,Waniguchi,0,0,0,,要是惹毛了美术部的模型师 还挺可怕的呢
 Dialogue: 0,0:17:41.26,0:17:44.67,对白 日语,Waniguchi,0,0,0,,美術部のモデラーは本気で怒らせるとおっかないねえ
