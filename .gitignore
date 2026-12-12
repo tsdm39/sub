@@ -6,10 +6,6 @@
 *.zip
 *.rar
 
-# Python（tools/ 下脚本与 clean_ass.py 运行时产生）
-__pycache__/
-*.py[cod]
-
 # clean_ass.py 生成的清洗稿
 *_cleaned.txt
 
@@ -21,3 +17,6 @@ desktop.ini
 # 编辑器（如需随仓库共享配置可删掉对应行）
 .vscode/
 .idea/
+
+# 文件挂载系统提交的gitkeep文件
+*.gitkeep
