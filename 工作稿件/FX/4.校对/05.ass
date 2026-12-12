@@ -18,8 +18,9 @@ Video File: A:/a1/fx/FX战士代理 05 [6342E506].mkv
 Video AR Mode: 4
 Video AR Value: 1.777778
 Video Zoom Percent: 0.625000
-Active Line: 859
-Video Position: 30973
+Scroll Position: 48
+Active Line: 54
+Video Position: 1179
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -63,11 +64,14 @@ Style: 遮罩-kuzu,梦源黑体 SC W20,50,&H00FFFFFF,&H000000FF,&H00000000,&H000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.00,0:00:04.98,场面文本,开幕警告,0,0,0,,{\c&HCECECE&\shad0\pos(968,254)\bord0.1}本故事纯属虚构
-Dialogue: 1,0:00:00.00,0:00:04.98,场面文本,开幕警告,0,0,0,,{\c&HCECECE&\bord0\shad0\q2\pos(968,372.2)\bord0.1}FX（外汇保证金交易）属于高风险商品 \N损失有可能超过保证金金额
-Dialogue: 1,0:00:00.00,0:00:04.98,场面文本,开幕警告,0,0,0,,{\an8\c&HCECECE&\bord0\shad0\q2\pos(968,480)\bord0.1}过度交易可能会给生活带来障碍 \N请务必深思熟虑 谨慎进行
-Dialogue: 1,0:00:00.00,0:00:04.98,场面文本,开幕警告,0,0,0,,{\an8\c&HCECECE&\q2\pos(968,625)\bord0.1}作品中有与日本法律法规不同的高杠杆交易以及海外 FX 业者的描写 \N但与非金融厅注册的业者进行交易存在风险 请勿进行
-Dialogue: 1,0:00:00.00,0:00:04.98,场面文本,开幕警告,0,0,0,,{\an8\c&HCECECE&\q2\pos(968,793.267)\bord0.1}此外 实际进行交易时 请仔细阅读合同缔结前交付书等文件 \N在理解其内容的基础上 自行判断并承担相应责任后再进行 FX 交易
+Dialogue: 1,0:00:00.00,0:00:04.98,场面文本,开幕警告,0,0,0,,{\c&HCECECE&\shad0\bord0.1\pos(961,943.4)}本字幕由 TSDM字幕组 制作   仅供学习与交流使用 禁止任何形式的商业用途\N本组字幕均遵循 CC BY-NC-SA 4.0 协议
+Dialogue: 1,0:00:00.00,0:00:04.98,场面文本,开幕警告,0,0,0,,{\c&HCECECE&\shad0\pos(968,254)\bord0.1}本故事纯属虚构。
+Dialogue: 1,0:00:00.00,0:00:04.98,场面文本,开幕警告,0,0,0,,{\c&HCECECE&\bord0\shad0\q2\pos(968,372.2)\bord0.1}FX（外汇保证金交易）属于高风险商品，\N损失有可能超过保证金金额。
+Dialogue: 1,0:00:00.00,0:00:04.98,场面文本,开幕警告,0,0,0,,{\an8\c&HCECECE&\bord0\shad0\q2\bord0.1\pos(968,419.2)}过度交易可能会给生活带来障碍，\N请务必深思熟虑、谨慎进行。
+Dialogue: 1,0:00:00.00,0:00:04.98,场面文本,开幕警告,0,0,0,,{\an8\c&HCECECE&\q2\bord0.1\pos(968,548.2)}作品中有与日本法律法规不同的高杠杆交易以及海外 FX 业者的描写，\N但与非金融厅注册的业者进行交易存在风险，请勿进行。
+Dialogue: 1,0:00:00.00,0:00:04.98,场面文本,开幕警告,0,0,0,,{\an8\c&HCECECE&\q2\bord0.1\pos(971.2,690.87)}此外，实际进行交易时，请仔细阅读合同缔结前交付书等文件，\N在理解其内容的基础上，自行判断并承担相应责任后再进行 FX 交易。
+Dialogue: 1,0:00:00.00,0:00:04.98,场面文本,开幕警告,0,0,0,,{\an8\c&HCECECE&\q2\bord0.1\pos(961.6,953.2)}本字幕作品包含{\c&H60E0FF&}AIGC{\c&HCECECE&}内容 AI将标记为{\c&H60E0FF&}黄色
+Dialogue: 1,0:00:00.00,0:00:04.98,场面文本,开幕警告,0,0,0,,{\c&HCECECE&\shad0\bord0.1}译：Aurora.Akie ルミエナ 流光  轴后：小花 kuzu {\c&H60E0FF&}Gemini Neon {\c&HCECECE&}校：Lomenot  压制：cyrian 监制：{\c&H60E0FF&}猫又弐號
 Dialogue: 0,0:00:00.00,0:00:04.98,遮罩,开幕警告 - 遮罩,0,0,0,,{\p1\c&1A1A1A&\clip(156.8,217.6,1814.4,964.8)}m 0 0 l 1920 0 l 1920 1080 l 0 1080
 Comment: 0,0:00:14.62,0:00:17.62,注释,,0,0,0,,<afterwork upper part: 小花>
 Comment: 0,0:00:14.64,0:00:17.64,对白 日语,,0,0,0,,part1
