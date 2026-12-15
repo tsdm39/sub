@@ -32,6 +32,7 @@ Style: 歌词 英语 ED,华文中宋,45,&H00FFFFFF,&HFF030569,&H00000000,&H00000
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Comment: 0,0:00:03.86,0:00:06.86,对白 日语,,0,0,0,,part1
+Dialogue: 0,0:00:00.00,0:00:07.00,声明,,0,0,0,,{\b0}本字幕由 {\b1\c&H00FFFF&}TSDM字幕组{\b1\c&HFFFFFF&} {\b0}制作  仅供学习与交流使用  禁止任何形式的商业用途{\b0}{\b1}\N听译{\b0} AuroraAkie 小花 {\b1}时轴{\b0} natsu  {\b1}校对 {\b0} Lomenot {\b1}压制{\b0} 天凝  {\b1}监制{\b0} 雍
 Dialogue: 1,0:00:07.01,0:00:09.14,对白 中文,Emilia,0,0,0,,谁的…手印?
 Dialogue: 0,0:00:07.01,0:00:09.14,对白 日语,Emilia,0,0,0,,誰かの…手形?
 Dialogue: 1,0:00:10.47,0:00:11.10,对白 中文,Emilia,0,0,0,,等等
